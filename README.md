@@ -1,6 +1,6 @@
 # CarSharing-Report-with-SQL-Queries-
 SIWES assessment project analysing car-sharing demand (2017–2018) by time, season and weather using Google Sheets and SQL.
-# CarSharing Report with SQL Queries
+
 
 ## About the project
 A car-sharing company wants to understand how willing people are to rent its cars, and how this relates to the time of day, month, season and weather. This project cleans the data, organises it into a database and uses SQL to answer business questions for the marketing team.
