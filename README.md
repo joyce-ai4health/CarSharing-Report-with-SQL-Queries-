@@ -22,11 +22,21 @@ Hourly records of customer demand from January 2017 to August 2018.
 4. Answer the business questions with SQL, focusing on 2017.
 
 ## Business questions
-- When was demand highest in 2017?
-- Which weekday, month and season had the highest and lowest average demand?
-- How did demand vary by hour on those weekdays?
-- What was the weather like, and how did demand differ between cold, mild and hot conditions?
-- How did the highest-demand month compare with other months?
+
+**(a)** Which date and time had the highest demand rate in 2017?
+
+**(b)** Which weekday, month and season had the highest and lowest average demand in 2017? Include the average demand values.
+
+**(c)** For the weekday(s) identified in (b), what was the average demand at each hour in 2017? Sort by average demand, highest first.
+
+**(d)** What was the weather like in 2017?
+- Was it mostly cold, mild or hot?
+- Which weather condition was the most prevalent?
+- What were the average, highest and lowest wind speed for each month? (table)
+- What were the average, highest and lowest humidity for each month? (table)
+- What was the average demand in cold, mild and hot weather? Sort highest first.
+
+**(e)** Show the information in (d) for the month with the highest average demand in 2017, for comparison with other months.highest-demand month compare with other months?
 
 ## Tools
 Google Sheets, MySQL Workbench and GitHub
